@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sindhu | Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: #0e0e1a;
+      color: #f3f3f3;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(14, 14, 26, 0.95);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 2rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #f3f3f3;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c47eff;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(to right, #2e0f3d, #1c1c2d);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+      animation: fadeIn 2s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      border: 3px solid #c47eff;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #aaa;
+    }
+
+    section {
+      padding: 5rem 2rem;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeIn 1.5s ease;
+    }
+
+    h2 {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      color: #c47eff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #1a1a2f;
+      border-radius: 10px;
+      padding: 1.5rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(196, 126, 255, 0.2);
+    }
+
+    .about p, .contact p {
+      line-height: 1.6;
+      color: #ccc;
+    }
+
+    .social-icons {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .social-icons a {
+      color: #c47eff;
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #888;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <img src="pf.jpg" alt="Sindhu's photo">
+    <h1>Hi, I'm Sindhu</h1>
+    <p>Web Developer • Beginner • Tech Enthusiast</p>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm Sindhu, a passionate and curious Web Developer currently pursuing my Bachelor’s degree in computer science at st.anns college for women(mehdipatnam).I’m currently focused on mastering front-end technologies like HTML, CSS, JavaScript, and tools like Bootstrap. I’ve also started exploring backend and version control with Git and GitHub.</p>
+   <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div><i class="fab fa-html5"></i><span>HTML</span></div>
+      <div><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+      <div><i class="fab fa-js"></i><span>JavaScript</span></div>
+      <div><i class="fab fa-bootstrap"></i><span>Bootstrap</span></div>
+      <div><i class="fab fa-github"></i><span>GitHub</span></div>
+    </div>
+  </section>
+
+  
+  
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Flip Card Study Tool</h3>
+        <p>A website using Bootstrap that lets students study with interactive flip cards.</p>
+      </div>
+      <div class="card">
+        <h3>Simple Shopping Site</h3>
+        <p>A basic shopping website showcasing products using responsive cards.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio </h3>
+        <p>This website! Clean, fast and mobile-friendly personal portfolio to showcase my work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>You can reach me via email at: <a href="mailto:sindhu9875@gmail.com">sindhu9875@gmail.com</a></p>
+
+  </section>
+
+  <footer>
+    © 2025 Sindhu. All rights reserved.
+  </footer>
+</body>
+</html>
